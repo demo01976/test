@@ -1,0 +1,48 @@
+/* Custom Styles for Personal Portfolio */
+body {
+  background-color: #f0f2f5;
+}
+
+h2 {
+  color: #007bff;
+}
+
+.card {
+  margin-bottom: 20px;
+}
+
+footer {
+  background-color: #343a40;
+  color: white;
+}
+
+/* Button Hover Effects */
+button:hover {
+  background-color: #0056b3;
+  cursor: pointer;
+}
+
+/* Section Styling */
+.bg-light {
+  background-color: #f8f9fa !important;
+}
+
+.bg-info {
+  background-color: #17a2b8 !important;
+}
+
+.bg-primary {
+  background-color: #007bff !important;
+}
+
+.bg-secondary {
+  background-color: #6c757d !important;
+}
+
+.text-primary {
+  color: #007bff !important;
+}
+
+.text-white {
+  color: white !important;
+}
